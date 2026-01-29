@@ -1,0 +1,44 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Simulation-02</title>
+<link href="250219.css" rel="stylesheet" type="text/css" />
+<style type="text/css">
+.style1 {	font-size: large;
+	color: #0000FF;
+}
+.style7 {color: #000000; }
+</style>
+</head>
+
+<body>
+<p class="Red-Large-Bold">シミュレーションのすすめ-拡散-01</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">まずは，<span class="Red-Bold">拡散現象</span>から取りかかりましょう．<br />
+<a href="Random-02.html">ここ</a>，で説明したように，拡散現象である，ランダムウォークは，以下のモデルから考えることができます．</p>
+<p>まず，１次元の空間を考えます．<br />
+  粒子は，この１次元上しか運動できない，とします．<br />
+  そして，条件として，<br />
+  <span class="Large-Bold-Red">　１．各粒子は速度ｖでτ秒ごとにδ＝ｖτだけ，右か左に移動する<br />
+    　２．左右に移動する確率は１/２で等しい<br />
+    　３．各粒子は他のすべての粒子と無関係に動く</span><br />
+  というものを与えます．</p>
+<p><img src="Random-01.jpg" alt="" width="535" height="261" /></p>
+<p>この，１．，２．で説明している．<br />
+　各ステップごとに左右に等確率で移動する<br />
+と言うところに，<br />
+　<span class="Large-Bold-Red">サイコロ</span><br />
+をおけばいいのです．<br />
+つまり，<br />
+　サイコロの目が，１，２，３なら右へ，４，５，６なら左へ<br />
+とサイコロを振っていけばいいのです．</p>
+<p>PCではランダム関数というものがあり（エクセルにもありますね），たいていは，０～１，の間のランダムな値を示しますので，<br />
+　０～０．５なら右へ，０．５～１なら左へ<br />
+と置き換えるといいでしょう．</p>
+<p>本当に，これだけで拡散現象を再現できるのでしょうか？</p>
+<p><span class="style7"><a href="Simulation-01.html"><img src="L-arrow.png" alt="l" width="57" height="34" /></a> <a href="index.html"><img src="TOP.png" alt="t" width="57" height="34" /></a> <a href="Simulation-03.html"><img src="R-arrow.png" alt="r" width="57" height="34" /></a></span></p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">&nbsp;</p>
+</body>
+</html>

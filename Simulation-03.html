@@ -1,0 +1,33 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Simulation-03</title>
+<link href="130819.css" rel="stylesheet" type="text/css" />
+<style type="text/css">
+.style7 {color: #000000; }
+</style>
+</head>
+
+<body>
+<p class="X-Large-RED">シミュレーションのすすめ-拡散-02</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">前ページの計算は，エクセルで単純に再現できます．</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;"><img src="Simulation-01.jpg" width="480" height="288" /></p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">これがその一例です．<br />
+エクセルにもランダム関数（RAND()）があり，0～1，の任意の値を作成してくれます．<br />
+このランダム関数が本当にランダム関数か？と言う問題は実はあるらしく，気になる方は，<a href="http://www.math.sci.hiroshima-u.ac.jp/~m-mat/MT/mt.html" target="_blank">ここ</a>，を参考にされたらよいでしょう<span class="X-Large-RED" style="color: #000; font-size: medium;">（通信総研，田中さん情報ありがとうございます）</span>．</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">さて，上のグラフは，<br />
+  <span class="Blue-Bold">　ｎステップ<br />
+  　＋１，－１，ずつ変位</span><br />
+という条件の下の計算でしたが，具体的な値，<span class="Red-Bold">ステップの大きさ，ステップ間隔</span>はどのように決定していけばよいでしょう？</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">それには，<span class="Large-Bold-Red">拡散の式</span>，そのものを利用すればよいのです．<br />
+<span class="Large-Bold-Red">拡散の式</span>は，</p>
+<p><img src="Simulation-01.gif" width="150" height="60" /></p>
+<p>ですので，これから<span class="Red-Bold">ステップの大きさ，ステップ間隔</span>，を決定することができます．つまり，</p>
+<p><img src="Simulation-02.gif" width="122" height="92" /></p>
+<p>という関係になるのです．<br />
+  <span class="X-Large-Bold-RED">Δｘを任意に決定すれば，Δｔ，が拡散係数を用いて決定できます．<br />
+逆に，Δｔを任意に決定すれば，Δｘを決定できます．</span></p>
+<p><span class="style7"><a href="Simulation-02.html"><img src="L-arrow.png" alt="l" width="57" height="34" /></a> <a href="index.html"><img src="TOP.png" alt="t" width="57" height="34" /></a> <a href="Simulation-04.html"><img src="R-arrow.png" alt="r" width="57" height="34" /></a></span></p>
+</body>
+</html>

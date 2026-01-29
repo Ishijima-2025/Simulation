@@ -1,0 +1,74 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>無題ドキュメント</title>
+<style type="text/css">
+<!--
+.style10 {color: #000000; }
+.style11 {color: #0000FF}
+.style12 {
+	font-size: x-large;
+	color: #FF0000;
+	font-weight: bold;
+}
+.style13 {
+	color: #FF0000;
+	font-size: large;
+}
+.style15 {color: #0000FF; font-size: large; }
+.style17 {color: #0000FF; font-size: medium; }
+.style19 {color: #0000FF; font-size: large; font-weight: bold; }
+.style21 {color: #FF0000; font-size: large; font-weight: bold; }
+.style22 {color: #FF0000}
+-->
+</style>
+</head>
+
+<body>
+<h1 class="style11">いかにノイズを含んだデータからシグナルを抽出するか</h1>
+<p>我々の実験により得られるデータには必ずノイズが含まれています．<br />
+従って，<br />
+　<span class="style12">Ｓ／Ｎ</span><br />
+つまり，<span class="style13">シグナル</span>と，<span class="style13">ノイズ</span>との比がデータのクォリティを示す指標となるのです．<br />
+ですので，実験系を組む場合，いかにこのノイズを減らすかが肝となるのです．</p>
+<p>ノイズの原因としては，様々なものが考えられます．<br />
+  <span class="style15">　長いスパンのもの<br />
+　短いスパンのもの</span><br />
+と分けて考えていきましょう．</p>
+<p><span class="style19">長いスパン</span>のものとしては，<br />
+　<span class="style11">温度ドリフト</span><br />
+などが一番身近なものです．<br />
+熱的に平衡にないシステムの場合，温度変化によるデータの変化が生じる場合が多いです．<br />
+これ以外にも，<br />
+<span class="style17">　水分の蒸発による溶液の濃度の上昇<br />
+　経年変化（蛍光の退色など）による変化</span><br />
+など，様々なものがあります．<br />
+</p>
+<p><span class="style19">短いスパン</span>のものとしては，<br />
+  <span class="style17">　測定機器の電気ノイズ，交流電流によるノイズ<br />
+　光（フォトン）の数のゆらぎ<br />
+　測定装置の振動</span><br />
+などなどこれまた様々です．<br />
+それ以外にも，プローブ（ガラスニードル，レーザートラップなど）の熱ゆらぎなども，この場合にはノイズと考えていいでしょう．</p>
+<p>さて，シグナルとノイズの関係は周波数によりある程度は分離できます．<br />
+  <span class="style21">　長いスパン　＝　低周波<br />
+  　シグナル　　＝　中周波<br />
+  　短いスパン　＝　高周波</span><br />
+と考えていいので（あくまで相対的ですが），<span class="style22">低周波カットフィルタ，高周波カットフィルタ</span>を使うことにより，シグナルだけを抽出することが可能です．</p>
+<p>長いスパンのノイズ（ドリフトなど）は，<br />
+  <span class="style22">　トレンド除去</span><br />
+などの操作により，ある程度は除去できます．</p>
+<p>しかし，問題なのは，<br />
+　<span class="style21">高周波成分を含んだシグナル</span><br />
+の場合です．<br />
+この場合には，短いスパンのノイズを高周波カットフィルタなどで除去しようとすると，シグナルまで影響を受けてしまいます．</p>
+<p>　高周波を含んだシグナル？<br />
+これはどのようなものがあるのでしょう．<br />
+代表的な例として，<br />
+　<span class="style12">ステップ状の変位</span><br />
+があるのです．</p>
+<p>次ページに具体的な例をしましましょう．</p>
+<p><span class="style10"><a href="index.html"><img src="L-arrow.png" alt="l" width="57" height="34" /></a> <a href="index.html"><img src="TOP.png" alt="t" width="57" height="34" /></a> <a href="CK-filter-02.html"><img src="R-arrow.png" alt="r" width="57" height="34" /></a></span></p>
+</body>
+</html>

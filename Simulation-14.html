@@ -1,0 +1,37 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Simulation-14</title>
+<link href="130819.css" rel="stylesheet" type="text/css" />
+<style type="text/css">
+.style7 {color: #000000; }
+</style>
+</head>
+
+<body>
+<p class="X-Large-RED">シミュレーションのすすめ-バネ拘束によるゆらぎ-04</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">実際の計算には，<br />
+　K=0.1 pN/nm<br />
+の弾性係数を使ってみました．<br />
+その際の波形は，</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;"><img src="Simulation-12.jpg" width="1032" height="271" /></p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">のようになります．<br />
+この位置のヒストグラムを解析すると，</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;"><img src="Simulation-13.jpg" width="342" height="336" /></p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">と正規分布となります．<br />
+その標準偏差は，6.44 nmとなりました．これは，<span class="Red-Bold">等分配の法則</span>，</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;"><img src="Simulation-15.gif" width="217" height="77" /></p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">から求めた値，(4.14 pN.nm/0.1pN/nm)<sup>1/2</sup>=6.43 nmとぴったり一致しました．</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">また，パワースペクトル密度を計算すると，</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;"><img src="Simulation-14.jpg" width="341" height="325" /></p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">とローレンツ型となりました．<br />
+これは，<a href="http://www.tagen.tohoku.ac.jp/labo/ishijima/power-01.html">レーザートラップの項目</a>で説明したように，</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;"><img src="Power-32.gif" width="370" height="116" /></p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;"><img src="Power-37.gif" width="226" height="264" /></p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">と一致しました．</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">このように，バネ拘束されたゆらぎもシミュレーションから導き出すことができます．<br />
+</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;"><span class="style7"><a href="Simulation-13.html"><img src="L-arrow.png" alt="l" width="57" height="34" /></a> <a href="index.html"><img src="TOP.png" alt="t" width="57" height="34" /></a> <a href="Simulation-14.html"><img src="R-arrow.png" alt="r" width="57" height="34" /></a></span></p>
+</body>
+</html>

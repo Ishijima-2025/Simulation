@@ -1,0 +1,35 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Simulation-04</title>
+<style type="text/css">
+.style7 {color: #000000; }
+</style>
+<link href="130819.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+<p class="X-Large-RED">シミュレーションのすすめ-二次元拡散-ドリフトのある場合-03</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">全ページの例は，一次元の拡散でしたが，もっとイメージしやすいように，二次元拡散を再現しましょう．<br />
+と言っても，行うことは大して変わりなく，<br />
+<span class="Red-Bold">　ｘ方向の拡散<br />
+　ｙ方向の拡散</span><br />
+それぞれを計算して，XYプロットを作成するだけです．<br />
+ここには，<br />
+<span class="Red-Bold">　X方向，Y方向の運動は独立である</span><br />
+という前提があります．</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;"><img src="Simulation-02.jpg" width="480" height="288" /></p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">これがその一例です．<br />
+このように，なんとなく平面を拡散運動しているような感じになったでしょうか．</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">では，<span class="X-Large-Bold-RED">流れ，ドリフト</span>があった場合の拡散運動はどのようにして再現することができるでしょうか？</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">これも，比較的簡単です．<br />
+全ページにあるようにステップ間隔の時間，Δｔ，を設定しましたね．<br />
+流れ，ドリフトの速度を，ｖ，とした場合，</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;"><img src="Simulation-03.gif" width="125" height="80" /></p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">となり，Δｔ，に進む変位を求めることができます．<br />
+この，Δｘを先の拡散の運動に，ステップ間隔ごとに加えていけばいいだけなのです．</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">では，<span class="Large-Bold-Red">障害物</span>などがあった場合の拡散運動はどのようにして再現できるでしょうか？</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;"><span class="style7"><a href="Simulation-03.html"><img src="L-arrow.png" alt="l" width="57" height="34" /></a> <a href="index.html"><img src="TOP.png" alt="t" width="57" height="34" /></a> <a href="Simulation-05.html"><img src="R-arrow.png" alt="r" width="57" height="34" /></a></span></p>
+</body>
+</html>

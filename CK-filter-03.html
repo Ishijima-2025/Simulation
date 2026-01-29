@@ -1,0 +1,40 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>無題ドキュメント</title>
+<style type="text/css">
+<!--
+.style1 {color: #0000FF}
+.style3 {color: #0000FF; font-size: large;}
+.style4 {
+	font-size: large;
+	color: #FF0000;
+}
+.style10 {color: #000000; }
+-->
+</style>
+</head>
+
+<body>
+<h1 class="style1">Chung-Kennedy filter</h1>
+<p>詳しくは，オリジナル論文，<br />
+ 　Chung, S. H. &amp; Kennedy, R. A. (1991). Forward-backward non-linear filtering technique for extracting small biological signals from noise. <em>J Neurosci Methods</em> <strong>40</strong>, 71-86.<br />
+　Leake, M. C., Wilson, D., Gautel, M. &amp; Simmons, R. M. (2004). The elasticity of single titin molecules using a two-bead optical tweezers assay. <em>Biophys J</em> <strong>87</strong>, 1112-35.<br />
+をご覧ください．<br />
+今回は，かみ砕いた説明をさせていただきます．</p>
+<p>まずは，実際のChug-Kennedy filter を使った結果から，</p>
+<p><img src="CK filter-03.jpg" width="636" height="500" /></p>
+<p>ごらんの通り，<br />
+　<span class="style3">青：Chug-Kennedy filter</span><br />
+   　<span class="style4">赤：ローパスフィルタ（４Ｈｚ，バタワース）</span><br />
+   のトレースの拡大図です．<br />
+明らかに，立ち上がりがシャープになっていることがわかります．</p>
+<p>このようにステップ状の変位が予想される場合には，非常に役に立つ手法です．<br />
+  もちろん，万能なフィルタではなく，このようなステップ状の変位が予想される場合に有効となります．<br />
+また，立ち上がりがシャープになっているからと言って，その部分の情報（サブステップなど）が維持されているかどうかはわかりません．</p>
+<p>それでは，このフィルタの原理，使い方を簡単に説明しましょう．</p>
+<p><span class="style10"><a href="CK-filter-02.html"><img src="L-arrow.png" alt="l" width="57" height="34" /></a> <a href="index.html"><img src="TOP.png" alt="t" width="57" height="34" /></a> <a href="CK-filter-04.html"><img src="R-arrow.png" alt="r" width="57" height="34" /></a></span><br />
+</p>
+</body>
+</html>

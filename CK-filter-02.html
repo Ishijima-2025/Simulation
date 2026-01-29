@@ -1,0 +1,57 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>無題ドキュメント</title>
+<style type="text/css">
+<!--
+.style10 {color: #000000; }
+.style11 {color: #0000FF}
+.style12 {
+	font-size: x-large;
+	color: #FF0000;
+}
+.style14 {font-size: x-large; color: #FF0000; font-weight: bold; }
+.style15 {font-size: x-large; color: #0000FF; font-weight: bold; }
+-->
+</style>
+</head>
+
+<body>
+<h1 class="style11">ステップ状の変位</h1>
+<p>さて，ステップ状の変位の代表的なトレースを見てみましょう．</p>
+<p><img src="CK filter-01.jpg" width="636" height="500" /> </p>
+<p>これは，単純に数値的に発生したシミュレーション波形です．<br />
+一応，キネシンのステップ運動に似せるため，<br />
+　<span class="style12">ステップ：8ｎｍ</span><br />
+にしてあります．<br />
+  しかも，1秒ごとの等間隔で．<br />
+ノイズは，レーザートラップでの計測で，トラップ力を，<br />
+  <img src="CK-01.gif" width="154" height="32" /><br />
+とした場合，等分配の法則，<br />
+  <img src="CK-02.gif" width="172" height="62" /><br />
+として得た値，</p>
+<p><img src="CK-03.gif" width="158" height="56" /></p>
+<p>のノイズを足し合わせています．<br />
+実際の実験では，高周波カットフィルタを使うことにより，もうすこし見栄えがいい結果となりますが．．．</p>
+<p>さて，なんとかステップらしき変位が見ることができます．<br />
+  これをどう解析するか．．．<br />
+  ある程度，フラットな部分ごとに区分けして，それぞれの平均値，平均値ごとの差，を求めて変位を求める，というのが一般的ですね．<br />
+しかし，もう少し，ノイズを除去したい，と言うことで高周波カットフィルタをかけ過ぎると．．．．．</p>
+<p><img src="CK filter-02.jpg" width="636" height="500" /></p>
+<p>４Ｈｚのローパスフィルタを使用しています．<br />
+  黄色いラインのように，かなりノイズは除去できますが，立ち上がりがかなりなまってきてしまいます．<br />
+あまり美しくないし，立ち上がりのところで何がおきているか，全くわかりません．</p>
+<p>では，<br />
+    <span class="style14">　立ち上がりもシャープなまま残したい<br />　
+      さらに，ノイズ成分を小さくしたい</span><br />
+と言うためには，どのようにすればよいでしょう？</p>
+<p>それが，Chugさんと，Kennedyさんが提唱した，<br />
+    <span class="style15">　Chung-Kennedy filter</span><br />
+なのです．</p>
+<p>では，次にそのフィルタを見てみましょう．</p>
+<p><span class="style10"><a href="CK-filter-01.html"><img src="L-arrow.png" alt="l" width="57" height="34" /></a> <a href="index.html"><img src="TOP.png" alt="t" width="57" height="34" /></a> <a href="CK-filter-03.html"><img src="R-arrow.png" alt="r" width="57" height="34" /></a></span><br />
+  <br />
+</p>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Simulation-05</title>
+<link href="130819.css" rel="stylesheet" type="text/css" />
+<style type="text/css">
+.style7 {color: #000000; }
+</style>
+</head>
+
+<body>
+<p class="X-Large-RED">シミュレーションのすすめ-二次元拡散-障害物がある場合-04</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;"><img src="Simulation-03.jpg" width="428" height="457" /></p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">このような状態を考えます．<br />
+黒い点を拡散で取り得る位置，赤い点が現在位置（L)を示します．<br />
+赤い線は隔壁で，これ以上右には進むことができません．</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">赤い点にいる場合，X方向には，右か左にしか移ることができません．<br />
+Y方向はX方向とは独立なので，この際には考えなくていいです．</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">さて，左に移る場合には問題なく，－Δｘだけ変位させればいいですね．<br />
+問題は，右に移る場合．</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">いろいろとシミュレーションしてみましたが，<br />
+　赤い線を完全弾性として，右に移動しようとした粒子は跳ね返る<br />
+という考え方が一番理論に適しているようです．つまり，</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;"><img src="Simulation-04.jpg" width="457" height="457" /></p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">という関係で，新しい位置に移ると考えるのです．</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">もし，壁が完全弾性体でなかったら？どうなるでしょう？<br />
+これは，細胞膜の裏打ち構造のゆらぎなどを考える上で重要ですね．<br />
+その場合には，単純に係数を掛けてあげればいいのでは，と思います．<br />
+<img src="Simulation-04.gif" width="237" height="50" /></p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">ここで，0≦α≦1，となりますね．<br />
+障壁のゆらぎなどはもっと複雑になりますが．</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">実際のシミュレーション結果を次ページにお示しします．</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;"><span class="style7"><a href="Simulation-04.html"><img src="L-arrow.png" alt="l" width="57" height="34" /></a> <a href="index.html"><img src="TOP.png" alt="t" width="57" height="34" /></a> <a href="Simulation-06.html"><img src="R-arrow.png" alt="r" width="57" height="34" /></a></span></p>
+</body>
+</html>

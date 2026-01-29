@@ -1,0 +1,117 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>無題ドキュメント</title>
+<script src="Scripts/AC_RunActiveContent.js" type="text/javascript"></script>
+<style type="text/css">
+<!--
+.style1 {color: #0000FF}
+.style10 {color: #000000; }
+.style11 {
+	font-size: large;
+	color: #0000FF;
+}
+.style12 {
+	color: #FF0000;
+	font-size: large;
+	font-weight: bold;
+}
+-->
+</style>
+</head>
+
+<body>
+<h1 class="style1">Chung-Kennedy filter　の原理</h1>
+<p>まずは，ムービーを見てもらったほうが，わかりやすいでしょう．</p>
+<p>
+  <script type="text/javascript">
+AC_FL_RunContent( 'codebase','http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=9,0,28,0','width','550','height','400','src','CK filter-080424','quality','high','pluginspage','http://www.adobe.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash','movie','CK filter-080424' ); //end AC code
+  </script>
+  <noscript>
+  <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=9,0,28,0" width="550" height="400">
+    <param name="movie" value="CK filter-080424.swf" />
+    <param name="quality" value="high" />
+    <embed src="CK filter-080424.swf" quality="high" pluginspage="http://www.adobe.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash" type="application/x-shockwave-flash" width="550" height="400"></embed>
+  </object>
+  </noscript>
+</p>
+<p>まず，二つの寄り添う，ウィンドウ，Ｗ，を設定します． <br />
+そのときの，平均，分散値を，</p>
+<table width="300" border="1">
+  <tr>
+    <td>&nbsp;</td>
+    <td>平均</td>
+    <td>分散</td>
+  </tr>
+  <tr>
+    <td>左ウィンドウ</td>
+    <td>μ1</td>
+    <td>Ｓ１</td>
+  </tr>
+  <tr>
+    <td>右ウィンドウ</td>
+    <td>μ２</td>
+    <td>Ｓ２</td>
+  </tr>
+</table>
+<p>とします．<br />
+当然ながら，ステップのない場所では，すべての値には変化がありません．<br />
+ステップがある場所で，<br />
+<span class="style11">　平均値：一様な上昇<br />
+　分散値：中央でピークを迎える変化</span><br />
+をします．<br />
+そして，</p>
+<p><img src="CK-04.gif" width="138" height="152" /></p>
+<p>と言う値を計算します．<br />
+ここで，ｒ，は，任意の定数で，<br />
+  <img src="CK-05.gif" width="104" height="32" /><br />
+の範囲にあります．</p>
+<p>そして，結果として，</p>
+<p><img src="CK-06.gif" width="198" height="38" /></p>
+<p>の値を得ます．<br />
+この二つのウィンドウを一つ一つずらしていって，その都度，xfit，をトレースすればよいのです．</p>
+<p>もし，ノイズのみでステップのないエリアを計算した場合，</p>
+<p><img src="CK-07.gif" width="120" height="72" /></p>
+<p>であるので，</p>
+<p><img src="CK-08.gif" width="80" height="38" /></p>
+<p>となります．</p>
+<p>しかし，もし，</p>
+<p><img src="CK-09.gif" width="78" height="36" /></p>
+<p>の場合には，</p>
+<p><img src="CK-10.gif" width="154" height="36" /></p>
+<p>となり，結果として，</p>
+<p><img src="CK-11.gif" width="80" height="38" /></p>
+<p>となります．</p>
+<p>逆に，</p>
+<p><img src="CK-12.gif" width="70" height="36" /></p>
+<p>の場合には，</p>
+<p><img src="CK-13.gif" width="158" height="36" /></p>
+<p>となり，</p>
+<p><img src="CK-14.gif" width="82" height="38" /></p>
+<p>となります．<br />
+  もちろん，この極端な二つの状態の中間状態も取り得ますが，そこは，<br />
+  　<span class="style12">ｒ</span><br />
+の値を大きくすることで，その極端さを増すことができます．</p>
+<p>実際に，LabViewで作成したプログラムをおいておきますので，自由に確かめてみてください．<br />
+  Ver.80で保存してあります．<br />
+<a href="CK filter-80.vi">CK filter-80.vi</a></p>
+<p>まずは，”実行”してみて，その効果のほどを見てください．<br />
+  赤が元波形，白がフィルター後の波形です．<br />
+ノイズがかなり減少し，さらに，ステップをきちんと反映しているのがわかります．</p>
+<p>次に，”ｒ値”をいじってみてください．<br />
+  　３０→１<br />
+  にすると，だいぶステップが鈍っているのがわかりますね．<br />
+”ステップの大きさ”を小さくすると，その効果がはっきりします．</p>
+<p>また，データポイントを減少させてみましょう．<br />
+”サンプル数”を１００，”ウィンドウ幅”を１０，まで減らしても，効果があることがわかります．<br />
+<br />
+”サンプル数”を２０，”ウィンドウ幅”を５，まで減らしても，まあまあ効果があることがわかります．<br />
+これなら，蛍光強度の変化など，ポイント数が少ない場合でも，まあなんとかなりそうですね．
+  <br />
+</p>
+<p>非常に簡単に説明しましたので，詳しくは，原論文を読んでみてくださいね．<br />
+なかなか賢い方法を考え出す人もいるもんです，関心関心．．．</p>
+<p><span class="style10"><a href="CK-filter-03.html"><img src="L-arrow.png" alt="l" width="57" height="34" /></a> <a href="index.html"><img src="TOP.png" alt="t" width="57" height="34" /></a> <a href="index.html"><img src="R-arrow.png" alt="r" width="57" height="34" /></a></span></p>
+</body>
+</html>

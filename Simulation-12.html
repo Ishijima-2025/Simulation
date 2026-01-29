@@ -1,0 +1,47 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Simulation-12</title>
+<link href="130819.css" rel="stylesheet" type="text/css" />
+<style type="text/css">
+.style7 {color: #000000; }
+</style>
+</head>
+
+<body>
+<p class="X-Large-RED">シミュレーションのすすめ-バネ拘束によるゆらぎ-02</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">このシミュレーションは，おなじみのモンテカルロ法，ですが，このような場合には，<span class="X-Large-Blue"><a href="http://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%88%E3%83%AD%E3%83%9D%E3%83%AA%E3%82%B9%E6%B3%95" target="_blank">メトロポリス法</a></span>，と呼ぶようです．<br />
+その手順は，<br />
+<span class="Large-Bold-Red">　１．+Δxか，-Δxか，を等確率で決定する．<br />
+　２．その際の，エネルギー変化を考える．<br />
+　３．エネルギー変化からボルツマン分布を考慮し，受け入れるか，棄却するかを判断する．<br />
+　４．繰り返す</span><br />
+と言うものです．<br />
+１．はモンテカルロ法独特のサイコロなのですが，特に２，３が重要であり，以下に説明します．</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;"> ある地点，ｘに存在し次のステップ，±Δxの変位を考えると，その際のエネルギー差は，原点に戻る方向（縮む）と，離れる方向（伸びる）で異なり（xが正負の時があるので）ます．<br />
+バネの弾性エネルギーは，ここで，示したように，</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;"><img src="Simulation-11.gif" width="145" height="77" /></p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">となります（ここで，Kはバネ定数）．<br />
+従って，伸びる場合と，縮む場合ではエネルギー変化は，</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;"><img src="Simulation-12.gif" width="397" height="250" /></p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">となり，正負逆転します．その際に，移動できるかどうかはボルツマン分布に従うのです（手順　３．）．つまり，</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;"><img src="Simulation-13.gif" width="230" height="285" /></p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">と言う条件があらたにくわわるのです．ここで重要なのは，<br />
+  　<span class="X-Large-Bold-RED">伸びる：手順１．の±の確率とボルツマン分布による値の積</span><br />
+  です．同様に，縮む方も同様な積なのですが，ボルツマン分布による値が1以上なので，手順1．による確率のみとなります．<br />
+  ですので，手順１．で縮む方への変位を選んだら，そのまま縮む方向に変位します．<br />
+  逆に，伸びる方向の場合には，ボルツマン分布に従い，<br />
+  　<span class="Red-Bold">伸びる　もしくは　現状にとどまる</span><br />
+という二つの選択肢となります．</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">フローチャート（らしきもの）で表示すると，</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;"><img src="Simulation-11.jpg" width="442" height="356" /></p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">これを繰り返していくこととなります．</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">ここで，最初の方は，<span class="X-Large-RED" style="color: #000; font-size: medium;">±Δxの変位</span>，と言っていたのに，後半からは，伸びる，縮む，という言葉に変えたのは，<br />
+  　ｘの値が正か負か<br />
+によって，<span class="X-Large-RED" style="color: #000; font-size: medium;">±Δxの変位</span>が伸びる，縮むで逆になるからです．</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;">次に，<span class="Red-Bold">ΔｔとΔｘとの関係</span>を検討しましょう．<br />
+</p>
+<p class="X-Large-RED" style="color: #000; font-size: medium;"><span class="style7"><a href="Simulation-11.html"><img src="L-arrow.png" alt="l" width="57" height="34" /></a> <a href="index.html"><img src="TOP.png" alt="t" width="57" height="34" /></a> <a href="Simulation-13.html"><img src="R-arrow.png" alt="r" width="57" height="34" /></a></span></p>
+</body>
+</html>
